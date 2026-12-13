@@ -18,13 +18,19 @@
 
 <br/><br/>
 
-[Overview](#-project-overview) •
-[Objectives](#-project-objectives) •
-[Workflow](#-project-workflow) •
-[Dashboard](#-power-bi-dashboard) •
-[Tools](#-tools--technologies) •
-[Structure](#-repository-structure) •
-[Author](#-author)
+<a href="#project-overview">Overview</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#project-objectives">Objectives</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#project-workflow">Workflow</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#power-bi-dashboard">Dashboard</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#tools-technologies">Tools</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#repository-structure">Structure</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#author">Author</a>
 
 </div>
 
@@ -33,6 +39,8 @@
 <!-- ===================================================== -->
 <!--                    PROJECT OVERVIEW                   -->
 <!-- ===================================================== -->
+
+<a id="project-overview"></a>
 
 ## 🎮 Project Overview
 
@@ -51,6 +59,8 @@ By combining two different Steam data snapshots, the project explores gaming tre
 
 ---
 
+<a id="dataset-highlights"></a>
+
 ## 📊 Dataset Highlights
 
 <div align="center">
@@ -68,6 +78,8 @@ By combining two different Steam data snapshots, the project explores gaming tre
 
 ---
 
+<a id="project-objectives"></a>
+
 ## 🎯 Project Objectives
 
 - Analyze game popularity and player engagement.
@@ -79,6 +91,8 @@ By combining two different Steam data snapshots, the project explores gaming tre
 - Build interactive dashboards to communicate analytical findings.
 
 ---
+
+<a id="project-workflow"></a>
 
 ## ⚙️ Project Workflow
 
@@ -97,21 +111,28 @@ By combining two different Steam data snapshots, the project explores gaming tre
 </div>
 
 ### 1. Data Collection
+
 Collected and organized the original Steam datasets from multiple sources.
 
 ### 2. Data Cleaning & Preprocessing
+
 Used Python and Pandas to clean, transform, and prepare the datasets for analysis.
 
 ### 3. Data Integration
+
 Combined the required datasets and prepared the final analytical dataset.
 
 ### 4. Exploratory Data Analysis
+
 Explored gaming trends, player engagement, reviews, and pricing patterns.
 
 ### 5. Data Visualization
+
 Developed an interactive Power BI dashboard to present the findings.
 
 ---
+
+<a id="power-bi-dashboard"></a>
 
 ## 🖥️ Power BI Dashboard
 
@@ -140,6 +161,8 @@ The project includes six analytical dashboard pages:
 
 ---
 
+<a id="tools-technologies"></a>
+
 ## 🛠️ Tools & Technologies
 
 <div align="center">
@@ -162,6 +185,8 @@ The project includes six analytical dashboard pages:
 </div>
 
 ---
+
+<a id="repository-structure"></a>
 
 ## 📂 Repository Structure
 
@@ -193,6 +218,8 @@ Steam-Games-Analytics/
 
 ---
 
+<a id="getting-started"></a>
+
 ## 🚀 Getting Started
 
 ### 1. Clone the Repository
@@ -223,6 +250,8 @@ Open the `.pbix` file inside the `powerbi` directory using Microsoft Power BI De
 
 ---
 
+<a id="author"></a>
+
 ## 👨‍💻 Author
 
 <div align="center">
@@ -239,11 +268,11 @@ Qena University
 <a href="https://github.com/TURKI924">
 <img src="https://img.shields.io/badge/GitHub-TURKI924-181717?style=for-the-badge&logo=github"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/mohamed-terkawy-716b88356/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://turki924.github.io/MyPortfolio-/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-176B87?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
